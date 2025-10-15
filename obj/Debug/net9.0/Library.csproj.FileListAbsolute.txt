@@ -1,0 +1,14 @@
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.AssemblyInfoInputs.cache
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.AssemblyInfo.cs
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.csproj.CoreCompileInputs.cache
+D:\Projects\C#\Library\bin\Debug\net9.0\Library.exe
+D:\Projects\C#\Library\bin\Debug\net9.0\Library.deps.json
+D:\Projects\C#\Library\bin\Debug\net9.0\Library.runtimeconfig.json
+D:\Projects\C#\Library\bin\Debug\net9.0\Library.dll
+D:\Projects\C#\Library\bin\Debug\net9.0\Library.pdb
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.dll
+D:\Projects\C#\Library\obj\Debug\net9.0\refint\Library.dll
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.pdb
+D:\Projects\C#\Library\obj\Debug\net9.0\Library.genruntimeconfig.cache
+D:\Projects\C#\Library\obj\Debug\net9.0\ref\Library.dll
